@@ -1,0 +1,70 @@
+{
+    "scope":  "Standalone synthetic evidence",
+    "files":  [
+                  {
+                      "path":  "build.py",
+                      "sha256":  "97c647e8833c4cad59d49da02d9bf4c8a5b6b5e4a6c79fe1bf6e9fcda13b82a6",
+                      "bytes":  8875
+                  },
+                  {
+                      "path":  "indexer.py",
+                      "sha256":  "2dc70e65523fcfa278cb3d0d5a5829310bf4cd0fd738d53d2abb867e0f1d88ca",
+                      "bytes":  16617
+                  },
+                  {
+                      "path":  "lab.py",
+                      "sha256":  "33e10698f12933589f81c5b151cf42ccea5bcb1ce25abb2ce1b292649c5091ae",
+                      "bytes":  18091
+                  },
+                  {
+                      "path":  "template.html",
+                      "sha256":  "f8fda9094064723c718cffbf40ea17c912532571704e74dd6086dc147f6bbea7",
+                      "bytes":  2119
+                  },
+                  {
+                      "path":  "ui.css",
+                      "sha256":  "7c7be3b471fb236edb69edb06665ffbdc81dbd27b6bd1d1bf3f6f964fc9b2751",
+                      "bytes":  15231
+                  },
+                  {
+                      "path":  "ui.js",
+                      "sha256":  "3ca8c48598ec4362ab1dc9846c68ded35b7d5772007d8516a855acebd92eb9d9",
+                      "bytes":  33095
+                  },
+                  {
+                      "path":  "viz.js",
+                      "sha256":  "2146fefb11eec7f7d132a494fb58bd50736b8320d242abce42f39bdb9c572e70",
+                      "bytes":  17449
+                  },
+                  {
+                      "path":  "test_indexer.py",
+                      "sha256":  "e20265f45f1ab7eef56162feae5b539158dff36c507391a21f767275a8fd33f3",
+                      "bytes":  11138
+                  },
+                  {
+                      "path":  "test_lab.py",
+                      "sha256":  "5e83f99cb1dc9b4927d61b4f38440a6fd997e591ff8530a615123677d73fcac1",
+                      "bytes":  6825
+                  },
+                  {
+                      "path":  "test_viz.js",
+                      "sha256":  "01fa2524cb962850a4b2fcf34234b6b3805626b573f2fca2731eed456f3b472e",
+                      "bytes":  4600
+                  },
+                  {
+                      "path":  "Code-Observatory.html",
+                      "sha256":  "962dd0eff546e0626449638d3da2eeb6b05678266d75784b7f39c1fe59928d97",
+                      "bytes":  1562166
+                  },
+                  {
+                      "path":  "README.md",
+                      "sha256":  "c093255e352e23436176773769a7ec68c137d397b5b0c4a4c7bc276abded815e",
+                      "bytes":  2678
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "sha256":  "2dd0bc5f907a2bb6b17f05ec259a2d65b958d54aa8dca763c303c12b90fab54f",
+                      "bytes":  2052
+                  }
+              ]
+}
